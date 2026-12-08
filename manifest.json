@@ -942,42 +942,6 @@
         "GithubSHA1": "6f9d32b4fa58181c369b4da17a73383d8171763c"
       }
     },
-    "rjd3revisions": {
-      "Source": "github",
-      "Repository": null,
-      "description": {
-        "Package": "rjd3revisions",
-        "Type": "Package",
-        "Title": "Revision analysis with 'JDemetra+ 3.0'",
-        "Version": "1.1.0",
-        "Authors@R": "\n    person(given = \"Corentin\",\n           family = \"Lemasson\",\n           role = c(\"aut\", \"cre\"),\n           email = \"corentin.lemasson@nbb.be\")",
-        "Description": "Interface around 'JDemetra+ 3.x' sa-toolkit \n             (<https://github.com/jdemetra/jdemetra-core>), STACE project.\n             It performs a battery of tests on revisions and submit a report \n             with the results. The various tests enable the users to detect\n             potential bias and sources of inefficiency in preliminary \n             estimates.",
-        "Depends": "R (>= 3.6.0)",
-        "Imports": "rJava (>= 1.0-6), rjd3toolkit (>= 3.0.1), knitr, rmarkdown",
-        "Suggest": "readxl, formattable, kableExtra",
-        "SystemRequirements": "Java JRE 17 or higher",
-        "License": "EUPL",
-        "Encoding": "UTF-8",
-        "Collate": "'jd3_ts.R' 'jd3_rslts.R' 'output.R' 'report.R'\n'revision_analysis.R' 'revisions.R' 'tests.R' 'vintages.R'\n'zzz.R'",
-        "RoxygenNote": "7.2.3",
-        "VignetteBuilder": "knitr",
-        "RemoteType": "github",
-        "RemoteHost": "api.github.com",
-        "RemoteRepo": "rjd3revisions",
-        "RemoteUsername": "rjdemetra",
-        "RemoteRef": "HEAD",
-        "RemoteSha": "35ce4953babe6e6de8c76e1c70f1865ba4b13a79",
-        "GithubRepo": "rjd3revisions",
-        "GithubUsername": "rjdemetra",
-        "GithubRef": "HEAD",
-        "GithubSHA1": "35ce4953babe6e6de8c76e1c70f1865ba4b13a79",
-        "NeedsCompilation": "no",
-        "Packaged": "2024-01-16 10:28:58 UTC; 24055880912",
-        "Author": "Corentin Lemasson [aut, cre]",
-        "Maintainer": "Corentin Lemasson <corentin.lemasson@nbb.be>",
-        "Built": "R 4.3.2; ; 2024-01-16 10:28:59 UTC; windows"
-      }
-    },
     "rjd3toolkit": {
       "Source": "github",
       "Repository": null,
@@ -1396,7 +1360,7 @@
   },
   "files": {
     "app.R": {
-      "checksum": "415d8b82ce5b78c7d6d0fcbedad5a5ef"
+      "checksum": "b552f949ab4e5fc0bf8fb56cf6c0e281"
     }
   },
   "users": null
